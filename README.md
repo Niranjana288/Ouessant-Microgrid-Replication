@@ -10,13 +10,15 @@ That's the question I explored in this project, focusing on Ouessant Island, Fra
 
 But I didn't want to stop at just reproducing the original model. I wanted to understand *why* the system performed the way it did, where it could improve, and what would happen if I changed different parts of it.
 
-## My TKS Journey
+## Why I Chose This Project
 
-I worked on this project as part of my journey at **The Knowledge Society (TKS)**, where I've been learning to approach real-world problems through research, experimentation, and independent projects.
+As part of my ongoing experience with The Knowledge Society (TKS), I've been exploring real-world problems where technology and engineering can make a difference.
 
-This project pushed me to explore an area I was genuinely curious about: sustainable energy and how engineering can help solve problems faced by remote communities.
+I've always been interested in how we can use engineering to tackle challenges around sustainability, and energy systems seemed like a fascinating place to start.
 
-I went from understanding an existing simulation to experimenting with different configurations, analysing results, and developing my own recommendations.
+This project gave me the opportunity to explore that interest hands-on — not just by studying how a microgrid works, but by experimenting with it, questioning its limitations, and finding ways it could potentially be improved.
+
+It's also been a learning experience in Python, computational modelling, and analysing real-world engineering problems.
 
 ## What I Explored
 
